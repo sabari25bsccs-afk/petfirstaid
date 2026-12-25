@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <!-- Soft amber-cream backdrop -->
+    <path android:fillColor="#FFF7EB" android:pathData="M0,0 h240 v180 h-240 z" />
+    <path android:fillColor="#FCEBD1" android:pathData="M0,126 C55,104 140,108 240,128 L240,180 L0,180 Z" />
+    <!-- Calm resting grass tufts -->
+    <path android:fillColor="#83C5BE" android:pathData="M28,136 L34,118 L39,136 L46,120 L48,136 Z" />
+    <path android:fillColor="#83C5BE" android:pathData="M196,140 L202,122 L208,140 Z" />
+    <!-- Ground shadow -->
+    <path android:fillColor="#E5CFAF" android:pathData="M48,150 a72,10 0 1,0 144,0 a72,10 0 1,0 -144,0" />
+    <!-- Resting dog body (kept calm & still) -->
+    <path android:fillColor="#9D6B53" android:pathData="M56,124 C56,102 82,92 122,94 C150,96 168,110 166,132 L164,146 L58,146 Z" />
+    <!-- Extended paw -->
+    <path android:fillColor="#D4A373" android:pathData="M148,134 L184,136 C190,136 190,148 182,148 L146,146 Z" />
+    <!-- Subtle bite awareness halo on paw -->
+    <path android:fillColor="#33D62828" android:strokeColor="#D62828" android:strokeWidth="2.5"
+        android:pathData="M170,138 m-16,0 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0" />
+    <!-- Dog head resting calm -->
+    <path android:fillColor="#9D6B53" android:pathData="M50,86 C50,68 68,62 84,68 C98,74 102,90 94,104 C84,114 60,112 50,86 Z" />
+    <!-- Floppy ear -->
+    <path android:fillColor="#6F4533" android:pathData="M54,74 C42,80 42,100 52,108 C58,104 60,92 60,78 Z" />
+    <!-- Muzzle -->
+    <path android:fillColor="#E9C49A" android:pathData="M82,82 L106,86 C108,88 108,94 102,96 L82,96 Z" />
+    <!-- Eye -->
+    <path android:fillColor="#2A1E1A" android:pathData="M78,78 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <!-- Nose -->
+    <path android:fillColor="#2A1E1A" android:pathData="M104,85 a4,3 0 1,0 8,0 a4,3 0 1,0 -8,0" />
+    <!-- Keep-safe distance snake silhouette in background (never approach!) -->
+    <path android:fillColor="#00000000" android:strokeColor="#2A9D8F" android:strokeWidth="7" android:strokeLineCap="round"
+        android:pathData="M150,76 C160,64 172,88 184,74 C194,62 204,64 210,72" />
+    <path android:fillColor="#2A9D8F" android:pathData="M210,72 m-5,0 a5,4 0 1,0 10,0 a5,4 0 1,0 -10,0" />
+    <!-- Dashed safe distance line -->
+    <path android:fillColor="#00000000" android:strokeColor="#E76F51" android:strokeWidth="2.5" android:strokeLineCap="round"
+        android:pathData="M140,94 L220,94" />
+    <!-- Warning triangle top-right -->
+    <path android:fillColor="#D62828" android:pathData="M198,16 L220,52 L176,52 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M196,28 h4 v11 h-4 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M198,44 m-2.3,0 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0" />
+    <!-- Horizontal heart-level arrow indicating keep pet level & still -->
+    <path android:fillColor="#006D77" android:pathData="M24,26 h54 v8 h-54 z" />
+    <path android:fillColor="#006D77" android:pathData="M78,20 L92,30 L78,40 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M36,28 h30 v4 h-30 z" />
+</vector>

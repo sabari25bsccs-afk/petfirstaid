@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PetFirstAid</string>
+    <string name="offline_badge">Offline Ready</string>
+    <string name="online_status">Online</string>
+    <string name="offline_status">Offline</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White heart-shield badge -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,22 C39,22 27,32 27,46 C27,63 54,84 54,84 C54,84 81,63 81,46 C81,32 69,22 54,22 Z" />
+    <!-- Teal paw pad with emergency cross -->
+    <path
+        android:fillColor="#006D77"
+        android:pathData="M49,38 h10 v10 h10 v10 h-10 v10 h-10 v-10 h-10 v-10 h10 z" />
+    <!-- Small coral pulse dot -->
+    <path
+        android:fillColor="#D62828"
+        android:pathData="M54,53 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>

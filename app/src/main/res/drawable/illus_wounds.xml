@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <!-- Soft mint-teal first-aid backdrop -->
+    <path android:fillColor="#EDF8F6" android:pathData="M0,0 h240 v180 h-240 z" />
+    <path android:fillColor="#D3EDE9" android:pathData="M0,136 h240 v44 h-240 z" />
+    <!-- First aid kit box (right) -->
+    <path android:fillColor="#83C5BE" android:pathData="M168,78 h28 v12 h-28 z" />
+    <path android:fillColor="#FFFFFF" android:strokeColor="#006D77" android:strokeWidth="3"
+        android:pathData="M150,88 h64 a10,10 0 0,1 10,10 v44 a10,10 0 0,1 -10,10 h-64 a10,10 0 0,1 -10,-10 v-44 a10,10 0 0,1 10,-10 z" />
+    <path android:fillColor="#D62828" android:pathData="M177,104 h10 v12 h12 v10 h-12 v12 h-10 v-12 h-12 v-10 h12 z" />
+    <!-- Ground shadow -->
+    <path android:fillColor="#BCE0DB" android:pathData="M24,152 a56,8 0 1,0 112,0 a56,8 0 1,0 -112,0" />
+    <!-- Dog paw resting cleanly on soft cloth -->
+    <path android:fillColor="#C68642" android:pathData="M42,102 C48,88 70,84 86,98 L108,128 C114,136 106,150 94,150 L54,150 C40,148 34,126 42,102 Z" />
+    <!-- Clean sterile gauze wrap around paw -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#83C5BE" android:strokeWidth="2.5"
+        android:pathData="M50,114 L98,118 L104,142 L48,138 Z" />
+    <!-- Gauze weave lines -->
+    <path android:fillColor="#00000000" android:strokeColor="#B8E0DC" android:strokeWidth="1.5"
+        android:pathData="M56,118 L96,136 M68,116 L100,130" />
+    <!-- Gentle pressure arrow pointing down to sterile pad -->
+    <path android:fillColor="#006D77" android:pathData="M74,48 h10 v32 h-10 z" />
+    <path android:fillColor="#006D77" android:pathData="M62,76 L96,76 L79,98 Z" />
+    <!-- Clean sparkle checks around bandage -->
+    <path android:fillColor="#2A9D8F" android:pathData="M114,98 l3,-8 l3,8 l8,3 l-8,3 l-3,8 l-3,-8 l-8,-3 z" />
+    <path android:fillColor="#2A9D8F" android:pathData="M34,82 l2,-5 l2,5 l5,2 l-5,2 l-2,5 l-2,-5 l-5,-2 z" />
+    <!-- Top-left pill badge -->
+    <path android:fillColor="#006D77" android:pathData="M24,20 h36 a8,8 0 0,1 8,8 v10 a8,8 0 0,1 -8,8 h-36 a8,8 0 0,1 -8,-8 v-10 a8,8 0 0,1 8,-8 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M38.5,25.5 h7 v5 h5 v7 h-5 v5 h-7 v-5 h-5 v-7 h5 z" />
+</vector>

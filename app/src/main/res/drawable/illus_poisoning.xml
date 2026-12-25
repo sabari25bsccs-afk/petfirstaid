@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <!-- Soft lavender-amber safety backdrop -->
+    <path android:fillColor="#FBF3FA" android:pathData="M0,0 h240 v180 h-240 z" />
+    <path android:fillColor="#F0E1F2" android:pathData="M0,136 h240 v44 h-240 z" />
+    <!-- Household chemical bottle (right, separated by shield) -->
+    <path android:fillColor="#7B2CBF" android:pathData="M174,64 h26 v16 h-26 z" />
+    <path android:fillColor="#9D4EDD" android:pathData="M162,80 h50 a8,8 0 0,1 8,8 v54 a8,8 0 0,1 -8,8 h-50 a8,8 0 0,1 -8,-8 v-54 a8,8 0 0,1 8,-8 z" />
+    <!-- Hazard diamond on bottle -->
+    <path android:fillColor="#FFB703" android:pathData="M187,96 L203,112 L187,128 L171,112 Z" />
+    <path android:fillColor="#3C096C" android:pathData="M185.2,104 h3.6 v9 h-3.6 z" />
+    <path android:fillColor="#3C096C" android:pathData="M187,118 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <!-- Chocolate bar / toxin icon -->
+    <path android:fillColor="#5C3A21" android:pathData="M132,126 h28 a4,4 0 0,1 4,4 v16 a4,4 0 0,1 -4,4 h-28 a4,4 0 0,1 -4,-4 v-16 a4,4 0 0,1 4,-4 z" />
+    <path android:fillColor="#7F4F24" android:pathData="M135,130 h8 v6 h-8 z M147,130 h8 v6 h-8 z M135,139 h8 v6 h-8 z M147,139 h8 v6 h-8 z" />
+    <!-- Curious cat sitting safely on left -->
+    <path android:fillColor="#E07A5F" android:pathData="M48,148 C46,118 54,102 68,100 C82,102 88,118 86,148 Z" />
+    <!-- Cat head -->
+    <path android:fillColor="#E07A5F" android:pathData="M68,84 m-20,0 a20,18 0 1,0 40,0 a20,18 0 1,0 -40,0" />
+    <!-- Cat ears -->
+    <path android:fillColor="#E07A5F" android:pathData="M50,72 L54,50 L66,68 Z" />
+    <path android:fillColor="#E07A5F" android:pathData="M86,72 L82,50 L70,68 Z" />
+    <path android:fillColor="#F4A28C" android:pathData="M53,68 L55,56 L62,67 Z" />
+    <path android:fillColor="#F4A28C" android:pathData="M83,68 L81,56 L74,67 Z" />
+    <!-- Cat eyes -->
+    <path android:fillColor="#2B211D" android:pathData="M60,82 a3,3.5 0 1,0 6,0 a3,3.5 0 1,0 -6,0" />
+    <path android:fillColor="#2B211D" android:pathData="M72,82 a3,3.5 0 1,0 6,0 a3,3.5 0 1,0 -6,0" />
+    <!-- Cat nose -->
+    <path android:fillColor="#B5523D" android:pathData="M66,89 L72,89 L69,93 Z" />
+    <!-- Protective stop/caution shield between pet and toxins -->
+    <path android:fillColor="#006D77" android:pathData="M118,32 L144,42 V68 C144,86 131,98 118,104 C105,98 92,86 92,68 V42 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M115,48 h6 v22 h-6 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M118,78 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+</vector>

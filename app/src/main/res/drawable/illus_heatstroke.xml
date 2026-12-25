@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="180">
+    <!-- Cool sky-blue recovery backdrop -->
+    <path android:fillColor="#EDF7FC" android:pathData="M0,0 h240 v180 h-240 z" />
+    <!-- Soft shade umbrella/canopy top-left -->
+    <path android:fillColor="#83C5BE" android:pathData="M18,74 C26,32 76,20 118,52 L18,74 Z" />
+    <path android:fillColor="#006D77" android:pathData="M68,62 L76,148" android:strokeColor="#006D77" android:strokeWidth="4" />
+    <!-- Ground -->
+    <path android:fillColor="#D4EDF7" android:pathData="M0,136 h240 v44 h-240 z" />
+    <!-- Cool damp towel draped calmly over dog -->
+    <path android:fillColor="#48CAE4" android:pathData="M74,104 C82,92 126,90 142,108 L138,140 L76,140 Z" />
+    <!-- Dog resting in shade -->
+    <path android:fillColor="#D4A373" android:pathData="M56,120 C56,102 74,98 92,102 L144,108 C154,114 156,136 146,144 L56,144 Z" />
+    <!-- Cool damp towel on back -->
+    <path android:fillColor="#0096C7" android:pathData="M86,100 C102,96 124,98 134,110 L132,126 L88,124 Z" />
+    <!-- Dog head -->
+    <path android:fillColor="#D4A373" android:pathData="M48,92 C48,74 66,68 82,74 C94,80 96,98 84,110 C70,118 48,112 48,92 Z" />
+    <path android:fillColor="#A47148" android:pathData="M52,78 C42,84 42,102 52,110 C58,104 58,92 58,82 Z" />
+    <!-- Happy cooling eye & nose -->
+    <path android:fillColor="#2A1E1A" android:pathData="M72,88 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0" />
+    <path android:fillColor="#2A1E1A" android:pathData="M90,94 a3.8,3 0 1,0 7.6,0 a3.8,3 0 1,0 -7.6,0" />
+    <!-- Fresh cool water bowl -->
+    <path android:fillColor="#006D77" android:pathData="M168,128 h44 l-6,22 h-32 Z" />
+    <path android:fillColor="#48CAE4" android:pathData="M190,128 m-21,0 a21,5 0 1,0 42,0 a21,5 0 1,0 -42,0" />
+    <!-- Cooling water droplets -->
+    <path android:fillColor="#00B4D8" android:pathData="M150,72 C145,80 144,86 150,86 C156,86 155,80 150,72 Z" />
+    <path android:fillColor="#00B4D8" android:pathData="M168,58 C164,65 163,70 168,70 C173,70 172,65 168,58 Z" />
+    <!-- Thermometer badge top-right -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#E76F51" android:strokeWidth="2.5"
+        android:pathData="M198,20 a9,9 0 0,1 9,9 v28 a14,14 0 1,1 -18,0 v-28 a9,9 0 0,1 9,-9 Z" />
+    <path android:fillColor="#E76F51" android:pathData="M195,34 h6 v28 h-6 z" />
+    <path android:fillColor="#E76F51" android:pathData="M198,66 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <!-- Cooling breeze swirls -->
+    <path android:fillColor="#00000000" android:strokeColor="#0096C7" android:strokeWidth="2.5" android:strokeLineCap="round"
+        android:pathData="M126,64 C138,56 148,56 156,60" />
+    <path android:fillColor="#00000000" android:strokeColor="#0096C7" android:strokeWidth="2.5" android:strokeLineCap="round"
+        android:pathData="M122,78 C134,72 142,72 148,76" />
+</vector>
